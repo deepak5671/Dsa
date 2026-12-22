@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-08070D?style=for-the-badge&logo=openjdk&logoColor=FBBF24" alt="Java" />
-  <img src="https://img.shields.io/badge/Problems-16-08070D?style=for-the-badge&labelColor=08070D&color=F472B6" alt="16 problems" />
+  <img src="https://img.shields.io/badge/Problems-17-08070D?style=for-the-badge&labelColor=08070D&color=F472B6" alt="17 problems" />
   <img src="https://img.shields.io/badge/Topics-Arrays_·_Greedy_·_DP_·_Strings-08070D?style=for-the-badge&labelColor=08070D&color=FBBF24" alt="Topics" />
 </p>
 
@@ -42,6 +42,12 @@ Java solutions to classic data structures and algorithms problems. Every file st
 | # | Problem | Technique | Time | Code |
 |:-:|---|---|:-:|:-:|
 | 16 | Pattern search (KMP) | LPS / prefix function | `O(n + m)` | [kmp_algorithm.java](strings%20/kmp_algorithm.java) |
+
+### Graphs
+
+| # | Problem | Technique | Time | Code |
+|:-:|---|---|:-:|:-:|
+| 17 | Single-source shortest path | Dijkstra with a min-heap | `O((V+E) log V)` | [Dijkstra.java](graphs/Dijkstra.java) |
 
 ## ▶️ Run a solution
 
