@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-08070D?style=for-the-badge&logo=openjdk&logoColor=FBBF24" alt="Java" />
-  <img src="https://img.shields.io/badge/Problems-17-08070D?style=for-the-badge&labelColor=08070D&color=F472B6" alt="17 problems" />
+  <img src="https://img.shields.io/badge/Problems-18-08070D?style=for-the-badge&labelColor=08070D&color=F472B6" alt="18 problems" />
   <img src="https://img.shields.io/badge/Topics-Arrays_·_Greedy_·_DP_·_Strings-08070D?style=for-the-badge&labelColor=08070D&color=FBBF24" alt="Topics" />
 </p>
 
@@ -26,28 +26,29 @@ Java solutions to classic data structures and algorithms problems. Every file st
 | 8 | Find the duplicate number | XOR | `O(n)` | [FindDuplicateXOR.java](arrays/FindDuplicateXOR.java) |
 | 9 | Maximum overlapping intervals | Sort events, then sweep | `O(n log n)` | [IntervalOverlap.java](arrays/IntervalOverlap.java) |
 | 10 | Painter's partition | Binary search on the answer | `O(n log S)` | [painter_partition.java](arrays/painter_partition.java) |
+| 11 | 3Sum (triplets that sum to zero) | Sort, then two pointers | `O(n²)` | [ThreeSum.java](arrays/ThreeSum.java) |
 
 ### Dynamic programming
 
 | # | Problem | Technique | Time | Code |
 |:-:|---|---|:-:|:-:|
-| 11 | Coin change (minimum coins) | Bottom-up DP | `O(amount × coins)` | [coin_change.java](arrays/coin_change.java) |
-| 12 | 0/1 knapsack | 2D DP table | `O(n × W)` | [knapsack.java](arrays/knapsack.java) |
-| 13 | Matrix chain multiplication | Interval DP | `O(n³)` | [MatrixChainMultiplication.java](arrays/MatrixChainMultiplication.java) |
-| 14 | Longest common subsequence | 2D DP table | `O(m × n)` | [LongestCommonSubsequence.java](strings/LongestCommonSubsequence.java) |
-| 15 | Egg dropping puzzle | DP, then optimal "floors covered in m moves" DP | `O(k × m)` | [EggDrop.java](arrays/EggDrop.java) |
+| 12 | Coin change (minimum coins) | Bottom-up DP | `O(amount × coins)` | [coin_change.java](arrays/coin_change.java) |
+| 13 | 0/1 knapsack | 2D DP table | `O(n × W)` | [knapsack.java](arrays/knapsack.java) |
+| 14 | Matrix chain multiplication | Interval DP | `O(n³)` | [MatrixChainMultiplication.java](arrays/MatrixChainMultiplication.java) |
+| 15 | Longest common subsequence | 2D DP table | `O(m × n)` | [LongestCommonSubsequence.java](strings/LongestCommonSubsequence.java) |
+| 16 | Egg dropping puzzle | DP, then optimal "floors covered in m moves" DP | `O(k × m)` | [EggDrop.java](arrays/EggDrop.java) |
 
 ### Strings
 
 | # | Problem | Technique | Time | Code |
 |:-:|---|---|:-:|:-:|
-| 16 | Pattern search (KMP) | LPS / prefix function | `O(n + m)` | [kmp_algorithm.java](strings%20/kmp_algorithm.java) |
+| 17 | Pattern search (KMP) | LPS / prefix function | `O(n + m)` | [kmp_algorithm.java](strings%20/kmp_algorithm.java) |
 
 ### Graphs
 
 | # | Problem | Technique | Time | Code |
 |:-:|---|---|:-:|:-:|
-| 17 | Single-source shortest path | Dijkstra with a min-heap | `O((V+E) log V)` | [Dijkstra.java](graphs/Dijkstra.java) |
+| 18 | Single-source shortest path | Dijkstra with a min-heap | `O((V+E) log V)` | [Dijkstra.java](graphs/Dijkstra.java) |
 
 ## ▶️ Run a solution
 
