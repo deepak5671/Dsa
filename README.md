@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-08070D?style=for-the-badge&logo=openjdk&logoColor=FBBF24" alt="Java" />
-  <img src="https://img.shields.io/badge/Problems-18-08070D?style=for-the-badge&labelColor=08070D&color=F472B6" alt="18 problems" />
+  <img src="https://img.shields.io/badge/Problems-19-08070D?style=for-the-badge&labelColor=08070D&color=F472B6" alt="19 problems" />
   <img src="https://img.shields.io/badge/Topics-Arrays_·_Greedy_·_DP_·_Strings-08070D?style=for-the-badge&labelColor=08070D&color=FBBF24" alt="Topics" />
 </p>
 
@@ -49,6 +49,7 @@ Java solutions to classic data structures and algorithms problems. Every file st
 | # | Problem | Technique | Time | Code |
 |:-:|---|---|:-:|:-:|
 | 18 | Single-source shortest path | Dijkstra with a min-heap | `O((V+E) log V)` | [Dijkstra.java](graphs/Dijkstra.java) |
+| 19 | Shortest path with negative weights | Bellman-Ford, with negative cycle check | `O(V × E)` | [BellmanFord.java](graphs/BellmanFord.java) |
 
 ## ▶️ Run a solution
 
